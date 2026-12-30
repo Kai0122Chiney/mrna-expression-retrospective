@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/src/
+!/src/*.py
+!/src/sources.json
+!/results/
+!/results/v1_classification.json
+!/results/v1_continuous.json
+!/results/v2_paper.json
+!/results/v2_paper_check.json
+!/results/v2_early.json
+!/results/v2_early_check.json
+!/results/v2_comparison.json

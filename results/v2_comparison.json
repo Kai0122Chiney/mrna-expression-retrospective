@@ -1,0 +1,14 @@
+{
+  "rank_counts": [
+    3511,
+    2728
+  ],
+  "rank_auc": 0.7354797573775257,
+  "changed": 3705,
+  "mouse_extreme_counts": [
+    651,
+    1237
+  ],
+  "mouse_extreme_class_score": 0.7681112448108562,
+  "mouse_extreme_reg_score": 0.7597216892859316
+}

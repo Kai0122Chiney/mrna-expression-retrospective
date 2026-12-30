@@ -1,0 +1,38 @@
+{
+  "source0.xlsx": {
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-019-09469-3/MediaObjects/41467_2019_9469_MOESM7_ESM.xlsx",
+    "sha256": "c2e6a3ad726a339b9d16761efd2d6eb2268735022505e9c105b20fde26810d5f"
+  },
+  "source1.xlsx": {
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-019-09469-3/MediaObjects/41467_2019_9469_MOESM8_ESM.xlsx",
+    "sha256": "e0290d9a482c31bb433ca129e23d00b53f0c75d729f2d11bc21161834374e9ff"
+  },
+  "source2.xlsx": {
+    "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2211124717317953-mmc2.xlsx",
+    "sha256": "c010257c95e299c019cfc0db050303d9eb5a6d3cddf3211623c2f48c39ce23eb"
+  },
+  "MANE.GRCh38.v1.1.summary.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.1/MANE.GRCh38.v1.1.summary.txt.gz",
+    "sha256": "583fc9e0db486ff3c0260694c71495c5a86d8134d611a6e386951197f08f15a7"
+  },
+  "MANE.GRCh38.v1.1.refseq_rna.fna.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.1/MANE.GRCh38.v1.1.refseq_rna.fna.gz",
+    "sha256": "1da395ada3b9e42c3f07f3d486a626142fd62c5564657c7a151a2dea326ecc23"
+  },
+  "MANE.GRCh38.v1.1.refseq_genomic.gff.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/release_1.1/MANE.GRCh38.v1.1.refseq_genomic.gff.gz",
+    "sha256": "d764d8672cdb51a16e66ef4c8bdb3166358a55ce398570a392a268c51222f992"
+  },
+  "gencode.vM32.pc_transcripts.fa.gz": {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M32/gencode.vM32.pc_transcripts.fa.gz",
+    "sha256": "bbad732eff4128014152a6cf3dd51d12fd1d2a313cc8fe0565cd39fea6220ba5"
+  },
+  "dna2vec-20161219-0153-k3to8-100d-10c-29320Mbp-sliding-Xat.w2v": {
+    "url": "https://raw.githubusercontent.com/pnpnpn/dna2vec/master/pretrained/dna2vec-20161219-0153-k3to8-100d-10c-29320Mbp-sliding-Xat.w2v",
+    "sha256": "f85e82d723336b9467e1b3d2ed252a4aef371beb0e1f0344be769c547c813540"
+  },
+  "gencode.vM32.annotation.gtf.gz": {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M32/gencode.vM32.annotation.gtf.gz",
+    "sha256": "fdbc73e8aae36a29d6a8dabfa54d0bda7371e37cba07522d54c13fde29aba27a"
+  }
+}

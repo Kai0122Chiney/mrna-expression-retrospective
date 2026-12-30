@@ -1,0 +1,67 @@
+{
+  "seed": 20261214,
+  "features": 301,
+  "human": {
+    "usable": 7789,
+    "median_of_ratios": {
+      "boxcox_lambda": 0.052885150440868375,
+      "scaled_mean": 0.5195246895530083,
+      "rho_inverse_rna": 0.9902474625412699,
+      "low": 1690,
+      "high": 744
+    },
+    "ratio_of_means": {
+      "boxcox_lambda": 0.0846290224133198,
+      "scaled_mean": 0.5189360604049633,
+      "rho_inverse_rna": 0.9995834133379505,
+      "low": 1849,
+      "high": 823
+    },
+    "inverse_rna": {
+      "boxcox_lambda": 0.09057331890634432,
+      "scaled_mean": 0.5140408299242349,
+      "rho_inverse_rna": 1.0,
+      "low": 1979,
+      "high": 782
+    },
+    "entered": 2434,
+    "changed_group_with_ratio_of_means": 362,
+    "denominator_diagnostic_auc": 1.0,
+    "oof_auc": {
+      "SVR": 0.8037435579309029,
+      "LR": 0.7954189730864669,
+      "RF": 0.7863531526372718,
+      "KNN": 0.7413652414582935,
+      "length_only": 0.5767759432461667,
+      "shuffled": 0.47693500668066424
+    }
+  },
+  "mouse": {
+    "usable": 3132,
+    "median_of_ratios": {
+      "boxcox_lambda": -0.005281120649723782,
+      "scaled_mean": 0.4760904132524101,
+      "rho_inverse_rna": 0.9151314461552628,
+      "low": 2229,
+      "high": 903
+    },
+    "ratio_of_means": {
+      "boxcox_lambda": -0.03150957576453732,
+      "scaled_mean": 0.45710773164655055,
+      "rho_inverse_rna": 0.9999999999999999,
+      "low": 2480,
+      "high": 652
+    },
+    "inverse_rna": {
+      "boxcox_lambda": -0.03150957577597555,
+      "scaled_mean": 0.45710773164704255,
+      "rho_inverse_rna": 0.9999999999999999,
+      "low": 2480,
+      "high": 652
+    },
+    "entered": 3132,
+    "changed_group_with_ratio_of_means": 325,
+    "denominator_diagnostic_auc": 0.9426556312217833,
+    "external_auc": 0.660470283244079
+  }
+}
